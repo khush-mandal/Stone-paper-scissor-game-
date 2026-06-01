@@ -1,0 +1,90 @@
+*{padding: 0;
+margin: 0;
+}
+body{
+    background-color: rgb(234, 255, 0);
+    color: black;
+    text-align: center;
+    
+}
+
+h1{ 
+    height: 50px;
+    line-height: 50px;
+    background-color: #282828;
+    color: #ffffff;
+
+}
+.buttons{
+    margin-top: 10px;
+    height: 40vh;
+}
+
+#stone{
+    background-image: url("rock.png");
+    background-size: cover;
+}
+.btn:hover{
+    border: 5px solid rgba(0, 0, 0, 0.8);
+    cursor: pointer;
+}
+#paper{
+    background-image: url("paperre.png");
+    background-size: cover;
+}
+#scissor{
+    background-image: url("scessor.png");
+    background-size: contain;
+}
+.btn{
+    margin: 20px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-color: beige;
+    height: 150px;
+    width: 150px;
+}
+h2{
+    font-size: 40px;
+    font-weight: 700;
+}
+.score{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    font-size: 30px;
+    font-weight: 300;
+  
+}
+#yourScore, #compScore{
+    font-size: 60px;
+    color: rgb(0, 0, 255);
+}
+
+.message{
+    font-size: 24px;
+    font-weight: 800;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 20px;
+    height: 30px;
+    width: fit-content;
+    align-items: center;
+    padding: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 3px solid black;
+    border-radius: 10px;
+    background-color: aliceblue;
+    background-size: contain;
+}
+.reset-btn{
+    background-color: aqua;
+    background-size: cover;
+    font-size: large;
+    font-weight: 700;
+    border: 2px solid rgb(1, 1, 1);
+    border-radius: 20px;
+    height: 50px;
+    width: 170px;
+}
